@@ -67,9 +67,10 @@ function Home() {
                   <span className="text-blue-600 font-semibold">interface</span> <span className="text-slate-900 font-bold">Developer</span> &#123;
                 </div>
                 <div className="pl-4 space-y-1 text-slate-600">
-                  <div>name: <span className="text-blue-600">'Safidy'</span>;</div>
-                  <div>title: <span className="text-blue-600">'Full-Stack'</span>;</div>
-                  <div>skills: [<span className="text-blue-600">'React'</span>, <span className="text-blue-600">'TypeScript'</span>, <span className="text-blue-600">'C++'</span>];</div>
+                  <div>name: <span className="text-blue-600">'RAKOTOARIMANANA'</span>;</div>
+                  <div>firstName: <span className="text-blue-600">'Safidy Andriantsoa'</span>;</div>
+                  <div>title: <span className="text-blue-600">'Full-Stack web & Systems'</span>;</div>
+                  <div>Technologies: [<span className="text-blue-600">'React'</span>, <span className="text-blue-600">'TypeScript'</span>, <span className="text-blue-600">'NodeJs'</span>, <span className="text-blue-600">'NestJs'</span>, <span className="text-blue-600">'Fastify'</span>, <span className="text-blue-600">'C/C++'</span>];</div>
                   <div>focus: <span className="text-blue-600">'Performance & UI/UX'</span>;</div>
                 </div>
                 <div>&#125;</div>
