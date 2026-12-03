@@ -40,7 +40,7 @@ export default function Projects() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
         {PROJECTS.filter(p => projectCategory === 'All' || p.category === projectCategory).map((project) => (
-          <div key={project.id} className="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div key={project.id} className="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm shadow-gray-600 flex flex-col justify-between transition-all duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-xl">
             <img src={project.image} alt={project.title} className="h-56 w-full object-cover" />
             <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
               <div className="space-y-2">

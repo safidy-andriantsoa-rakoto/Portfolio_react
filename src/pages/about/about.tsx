@@ -24,7 +24,7 @@ export default function About() {
         <h2 className="text-2xl font-bold text-slate-900">Compétences Techniques</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {SKILL_CATEGORIES.map((cat, idx) => (
-            <div key={idx} className="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm space-y-4">
+            <div key={idx} className="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm shadow-gray-600 space-y-4 transition-all duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-xl">
               <div className="flex items-center gap-3">
                 <div className="p-2.5 rounded-xl bg-blue-50 border border-blue-100">
                   {cat.icon}
@@ -48,7 +48,7 @@ export default function About() {
         <h2 className="text-2xl font-bold text-slate-900">Parcours & Expérience</h2>
         <div className="space-y-6">
           {EXPERIENCES.map((exp, idx) => (
-            <div key={idx} className="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col md:flex-row md:items-start justify-between gap-4">
+            <div key={idx} className="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col md:flex-row md:items-start justify-between gap-4 shadow-gray-600 transition-all duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-xl">
               <div className="space-y-2 max-w-2xl">
                 <div className="text-xs font-bold text-blue-600">{exp.period}</div>
                 <h3 className="text-lg font-bold text-slate-900">{exp.role} — <span className="text-slate-600 font-normal">{exp.company}</span></h3>
