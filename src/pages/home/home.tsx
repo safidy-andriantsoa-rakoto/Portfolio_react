@@ -7,7 +7,7 @@ function Home() {
 
   return (
     <>
-      <div className="px-[8%] pt-[15%] sm:md:pt-[8%] space-y-10 animate-fadeIn">
+      <div className="px-[8%] space-y-10 animate-fadeIn bg-slate-100 pb-8">
         <section className="pt-8 flex flex-col lg:flex-row items-center justify-between gap-8">
           <div className="flex-1 space-y-6 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-blue-200 bg-blue-50 text-blue-700 text-xs font-semibold tracking-wide shadow-xs">
@@ -86,7 +86,7 @@ function Home() {
           </div>
         </section>
 
-        <section className="pt-20 px-[5%] grid grid-cols-1 sm:grid-cols-3 gap-6">
+        <section className="pt-10 px-[5%] grid grid-cols-1 sm:grid-cols-3 gap-6">
           <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm text-center">
             <div className="text-3xl font-black text-blue-600 mb-1">Commun-core 42</div>
             <div className="text-xs font-medium text-slate-500 uppercase tracking-wider">Peer-to-peer learning</div>
