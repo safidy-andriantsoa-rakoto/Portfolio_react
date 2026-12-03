@@ -88,17 +88,17 @@ function Home() {
           </div>
         </section>
 
-        <section className="pt-10 px-[5%] grid grid-cols-1 sm:grid-cols-3 gap-6">
+        <section className="px-[5%] grid grid-cols-1 sm:grid-cols-3 gap-6 justify-evenly">
           <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm text-center">
-            <div className="text-3xl font-black text-blue-600 mb-1">Commun-core 42</div>
+            <div className="text-3xl sm:text-2xl font-black text-blue-600 mb-1">Commun-core 42</div>
             <div className="text-xs font-medium text-slate-500 uppercase tracking-wider">Peer-to-peer learning</div>
           </div>
           <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm text-center">
-            <div className="text-3xl font-black text-blue-600 mb-1">5 Projets</div>
+            <div className="text-3xl sm:text-2xl font-black text-blue-600 mb-1">5 Projets</div>
             <div className="text-xs font-medium text-slate-500 uppercase tracking-wider">Web & Systèmes Déployés</div>
           </div>
           <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm text-center">
-            <div className="text-3xl font-black text-blue-600 mb-1">100%</div>
+            <div className="text-3xl sm:text-2xl font-black text-blue-600 mb-1">100%</div>
             <div className="text-xs font-medium text-slate-500 uppercase tracking-wider">Code Propre & Typé</div>
           </div>
         </section>
