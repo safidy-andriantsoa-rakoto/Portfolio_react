@@ -41,14 +41,7 @@ function Home() {
               </button>
             </div>
 
-            <div className="pt-8 border-t border-slate-200 flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-xs">
-              <span className="text-slate-500 font-semibold mr-2">Technologies clés:</span>
-              {["React", "TypeScript", "Tailwind CSS", "Node.js", "Fastify", "NestJS", "Docker", "C/C++"].map((tech) => (
-                <span key={tech} className="px-3 py-1 bg-white border border-slate-200 shadow-2xs rounded-lg font-medium text-slate-700">
-                  {tech}
-                </span>
-              ))}
-            </div>
+          
           </div>
 
           <div className="flex-1 w-full max-w-lg">
@@ -83,6 +76,15 @@ function Home() {
                 <span>Light Mode Active</span>
               </div>
             </div>
+
+          <div className="pt-8 border-t border-slate-200 flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-xs">
+              <span className="text-slate-500 font-semibold mr-2">Technologies clés:</span>
+              {["React", "TypeScript", "Tailwind CSS", "Node.js", "Fastify", "NestJS", "Docker", "C/C++"].map((tech) => (
+                <span key={tech} className="px-3 py-1 bg-white border border-slate-200 shadow-2xs rounded-lg font-semibold text-slate-700">
+                  {tech}
+                </span>
+              ))}
+          </div>
           </div>
         </section>
 
